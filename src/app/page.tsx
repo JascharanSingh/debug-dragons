@@ -73,17 +73,97 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Projects Section */}
+      {/* Projects Section - UPDATED */}
       <section id="projects" className="max-w-6xl mx-auto px-6 py-20">
         <h2 className="text-3xl font-bold text-purple-400 mb-10">Projects</h2>
         <div className="grid gap-8 md:grid-cols-2">
-          <div className="bg-[#12123e] p-6 rounded-lg shadow-md">
-            <h3 className="text-xl font-semibold text-purple-300 mb-2">65 Spirits</h3>
-            <p className="text-gray-300">E-commerce platform for liquor retail with secure checkout.</p>
+          {/* Project 1 */}
+          <div className="bg-[#12123e] p-6 rounded-lg shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-semibold text-purple-300 mb-2">
+              65 Spirits
+            </h3>
+            <p className="text-gray-300 mb-4">
+              A robust e-commerce platform for liquor retail, featuring secure
+              checkout and an admin dashboard.
+            </p>
+            <a
+              href="https://65spirits.com"
+              target="_blank"
+              className="text-purple-400 hover:underline"
+            >
+              Visit Site →
+            </a>
           </div>
-          <div className="bg-[#12123e] p-6 rounded-lg shadow-md">
-            <h3 className="text-xl font-semibold text-purple-300 mb-2">RB Chauffeur</h3>
-            <p className="text-gray-300">Luxury chauffeur booking with Google Maps integration.</p>
+
+          {/* Project 2 */}
+          <div className="bg-[#12123e] p-6 rounded-lg shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-semibold text-purple-300 mb-2">
+              RB Chauffeur
+            </h3>
+            <p className="text-gray-300 mb-4">
+              A luxury chauffeur booking service with Google Maps integration
+              and seamless reservation flow.
+            </p>
+            <a
+              href="https://rbchauffeur.com"
+              target="_blank"
+              className="text-purple-400 hover:underline"
+            >
+              Visit Site →
+            </a>
+          </div>
+
+          {/* Project 3 */}
+          <div className="bg-[#12123e] p-6 rounded-lg shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-semibold text-purple-300 mb-2">
+              Royal Turban NY
+            </h3>
+            <p className="text-gray-300 mb-4">
+              A performant, statically generated portfolio for a restaurant, with a headless CMS for dynamic blog content.
+            </p>
+            <a
+              href="https://royalturbanny.com"
+              target="_blank"
+              className="text-purple-400 hover:underline"
+            >
+              Visit Site →
+            </a>
+          </div>
+
+          {/* Project 4 */}
+          <div className="bg-[#12123e] p-6 rounded-lg shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-semibold text-purple-300 mb-2">
+              Park Out
+            </h3>
+            <p className="text-gray-300 mb-4">
+              Real-time parking availability app built with React, Node.js, and
+              WebSockets.
+            </p>
+            <a
+              href="https://github.com/ravimultani38/ctp_parking"
+              target="_blank"
+              className="text-purple-400 hover:underline"
+            >
+              GitHub →
+            </a>
+          </div>
+
+          {/* Project 5 */}
+          <div className="bg-[#12123e] p-6 rounded-lg shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-semibold text-purple-300 mb-2">
+              CUNY Connect
+            </h3>
+            <p className="text-gray-300 mb-4">
+              A centralized student platform delivering real-time updates and
+              alerts for CUNY campuses.
+            </p>
+            <a
+              href="https://github.com/ravimultani38/hackathon1"
+              target="_blank"
+              className="text-purple-400 hover:underline"
+            >
+              GitHub →
+            </a>
           </div>
         </div>
       </section>
@@ -95,12 +175,10 @@ export default function Home() {
           Let’s collaborate and build something amazing. Reach out today!
         </p>
         <div className="flex justify-center gap-6">
-          <a href="mailto:info@debugdragons.com" className="text-purple-300 hover:underline">
+          <a href="mailto:debugdragons4@gmail.com" className="text-purple-300 hover:underline">
             Email
           </a>
-          <a href="https://linkedin.com" target="_blank" className="text-purple-300 hover:underline">
-            LinkedIn
-          </a>
+         
           <a href="tel:+13472554826" className="text-purple-300 hover:underline">
             Phone
           </a>
